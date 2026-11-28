@@ -1,18 +1,12 @@
-[gd_scene load_steps=8 format=3 uid="uid://dtxprinxevrmt"]
+[gd_scene load_steps=7 format=3 uid="uid://dtxprinxevrmt"]
 
 [ext_resource type="Texture2D" uid="uid://c3osmj1khg17o" path="res://sprites/scenery/outdoor dirt platform.png" id="2_s4lrb"]
 [ext_resource type="Texture2D" uid="uid://l58f7tlku7bn" path="res://sprites/scenery/clouds and sky.png" id="3_cs5ya"]
-[ext_resource type="Script" uid="uid://u1d7w1rl3njh" path="res://scripts/start_btn.gd" id="3_s4lrb"]
+[ext_resource type="PackedScene" uid="uid://cdmkqws1leltw" path="res://scenes/title_card_and_menu.tscn" id="4_dc4i4"]
 [ext_resource type="AudioStream" uid="uid://cad315myr1lfb" path="res://sounds/files/DST-ReturnOfTowerDefenseTheme.mp3" id="4_mgrm8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8i3qt"]
 size = Vector2(256, 64)
-
-[sub_resource type="LabelSettings" id="LabelSettings_sa3yf"]
-font_size = 44
-font_color = Color(1, 0, 0, 1)
-outline_size = 4
-outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_s4lrb"]
 stream_count = 1
@@ -46,25 +40,17 @@ metadata/_edit_lock_ = true
 texture = ExtResource("2_s4lrb")
 metadata/_edit_lock_ = true
 
-[node name="Label" type="Label" parent="."]
-offset_left = 56.0
-offset_top = -32.0
-offset_right = 311.0
-offset_bottom = 29.0
-text = "Knight-Fight"
-label_settings = SubResource("LabelSettings_sa3yf")
-horizontal_alignment = 1
-
-[node name="Button" type="Button" parent="."]
-offset_left = 160.0
-offset_top = 48.0
-offset_right = 206.0
-offset_bottom = 79.0
-text = "Start"
-script = ExtResource("3_s4lrb")
-
 [node name="Bkgd Music" type="AudioStreamPlayer2D" parent="."]
 stream = SubResource("AudioStreamPlaylist_s4lrb")
 autoplay = true
 
-[connection signal="button_up" from="Button" to="Button" method="_on_button_up"]
+[node name="CenterContainer" type="CenterContainer" parent="."]
+offset_left = 4.0
+offset_top = -64.0
+offset_right = 364.0
+offset_bottom = 139.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TitleCardAndMenu" parent="CenterContainer" instance=ExtResource("4_dc4i4")]
+layout_mode = 2
