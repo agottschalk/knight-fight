@@ -17,8 +17,9 @@ config/icon="uid://b0wcqka0rywvs"
 
 [autoload]
 
-PlayerStateEnums="*res://scripts/player state machine/player_state_enums.gd"
-ColorPalettes="*res://scripts/ColorPalettes.gd"
+PlayerStateEnums="*res://scenes/fighters/player state machine/player_state_enums.gd"
+ColorPalettes="*res://scenes/fighters/ColorPalettes.gd"
+GameSettings="*res://scenes/ui/game_settings.gd"
 
 [display]
 

@@ -1,8 +1,8 @@
 [gd_scene load_steps=4 format=3 uid="uid://vjdm1oorhc7i"]
 
-[ext_resource type="PackedScene" uid="uid://b2x450wadsklu" path="res://scenes/fire_weapon_effect.tscn" id="2_1hdoj"]
+[ext_resource type="PackedScene" uid="uid://b2x450wadsklu" path="res://scenes/fighters/fire_weapon_effect.tscn" id="2_1hdoj"]
 [ext_resource type="SpriteFrames" uid="uid://oqdcgutdqela" path="res://anims/knight.tres" id="3_1hdoj"]
-[ext_resource type="PackedScene" uid="uid://estm0hjmknin" path="res://scenes/lightning_weapon_effect.tscn" id="3_j3am5"]
+[ext_resource type="PackedScene" uid="uid://estm0hjmknin" path="res://scenes/fighters/lightning_weapon_effect.tscn" id="3_j3am5"]
 
 [node name="Root" type="Node2D"]
 

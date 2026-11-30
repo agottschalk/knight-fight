@@ -1,8 +1,8 @@
 [gd_scene load_steps=7 format=3 uid="uid://b2x450wadsklu"]
 
 [ext_resource type="Texture2D" uid="uid://c25tgdy4b1dti" path="res://sprites/big flame.png" id="2_fhjvi"]
-[ext_resource type="Shader" uid="uid://dnjel6dkpokaf" path="res://scenes/fire_weapon_effect.gdshader" id="2_jk5h3"]
-[ext_resource type="Script" uid="uid://bchcb6h25yohg" path="res://scripts/weapon_effect_controller.gd" id="2_xnm7l"]
+[ext_resource type="Shader" uid="uid://dnjel6dkpokaf" path="res://scenes/fighters/fire_weapon_effect.gdshader" id="2_jk5h3"]
+[ext_resource type="Script" uid="uid://bchcb6h25yohg" path="res://scenes/fighters/weapon_effect_controller.gd" id="2_xnm7l"]
 [ext_resource type="Material" uid="uid://c8grouxhptsdl" path="res://weapon_up_emitter.tres" id="3_fhjvi"]
 [ext_resource type="Texture2D" uid="uid://b2t7lbkq4cm30" path="res://sprites/fireball palettes.png" id="3_jk5h3"]
 

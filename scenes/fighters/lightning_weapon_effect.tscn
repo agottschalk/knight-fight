@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://estm0hjmknin"]
 
 [ext_resource type="Texture2D" uid="uid://be7ttbf1im454" path="res://sprites/lingtning particle.png" id="1_p0ir2"]
-[ext_resource type="Script" uid="uid://bchcb6h25yohg" path="res://scripts/weapon_effect_controller.gd" id="2_q4bn1"]
+[ext_resource type="Script" uid="uid://bchcb6h25yohg" path="res://scenes/fighters/weapon_effect_controller.gd" id="2_q4bn1"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yj56x"]
 particle_flag_disable_z = true

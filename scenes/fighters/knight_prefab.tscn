@@ -1,11 +1,11 @@
 [gd_scene load_steps=26 format=3 uid="uid://nty66vivcb1c"]
 
-[ext_resource type="Script" uid="uid://djh17dgnaut2f" path="res://scripts/Player.gd" id="1_q40kv"]
+[ext_resource type="Script" uid="uid://djh17dgnaut2f" path="res://scenes/fighters/Player.gd" id="1_q40kv"]
 [ext_resource type="Shader" uid="uid://clqhtw3upgfv6" path="res://player_sprite.gdshader" id="2_kvgpa"]
 [ext_resource type="SpriteFrames" uid="uid://oqdcgutdqela" path="res://anims/knight.tres" id="3_q40kv"]
 [ext_resource type="Texture2D" uid="uid://b6yxugkybx221" path="res://sprites/icons/knight icons.png" id="4_xtp5v"]
 [ext_resource type="AudioStream" uid="uid://baftnn3d1a5cd" path="res://sounds/streams/ko_sounds.tres" id="5_gk8ll"]
-[ext_resource type="Script" uid="uid://ejsm1iug1dir" path="res://scripts/general_sounds_player.gd" id="6_bbnfa"]
+[ext_resource type="Script" uid="uid://ejsm1iug1dir" path="res://scenes/fighters/general_sounds_player.gd" id="6_bbnfa"]
 [ext_resource type="AudioStream" uid="uid://c78ad45x8qlci" path="res://sounds/files/swosh-09.wav" id="7_rv0x2"]
 [ext_resource type="AudioStream" uid="uid://brlx4no3oyxbo" path="res://sounds/files/swosh-13.wav" id="8_tilj3"]
 [ext_resource type="AudioStream" uid="uid://g8tixyqueduf" path="res://sounds/files/swosh-39.wav" id="9_g0tap"]

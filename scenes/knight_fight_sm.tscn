@@ -1,8 +1,8 @@
 [gd_scene load_steps=11 format=3 uid="uid://cnm0vvldabwvm"]
 
 [ext_resource type="Script" uid="uid://y3qt31weaisn" path="res://scripts/fight_scene_manager.gd" id="1_ur8l8"]
-[ext_resource type="PackedScene" uid="uid://b2x450wadsklu" path="res://scenes/fire_weapon_effect.tscn" id="5_8i3qt"]
-[ext_resource type="PackedScene" uid="uid://nty66vivcb1c" path="res://scenes/knight_prefab.tscn" id="5_8ji1m"]
+[ext_resource type="PackedScene" uid="uid://b2x450wadsklu" path="res://scenes/fighters/fire_weapon_effect.tscn" id="5_8i3qt"]
+[ext_resource type="PackedScene" uid="uid://nty66vivcb1c" path="res://scenes/fighters/knight_prefab.tscn" id="5_8ji1m"]
 [ext_resource type="Texture2D" uid="uid://c3osmj1khg17o" path="res://sprites/scenery/outdoor dirt platform.png" id="6_023ua"]
 [ext_resource type="Script" uid="uid://cphv21kdiff8a" path="res://scripts/fight_camera_controller.gd" id="6_bfl18"]
 [ext_resource type="Texture2D" uid="uid://l58f7tlku7bn" path="res://sprites/scenery/clouds and sky.png" id="7_2gorx"]
@@ -22,10 +22,10 @@ shuffle = true
 stream_count = 1
 stream_0 = ExtResource("7_023ua")
 
-[node name="Root" type="Node2D" node_paths=PackedStringArray("player_1", "player_2")]
+[node name="Root" type="Node2D" node_paths=PackedStringArray("player_l", "player_r")]
 script = ExtResource("1_ur8l8")
-player_1 = NodePath("k1")
-player_2 = NodePath("k2")
+player_l = NodePath("k1")
+player_r = NodePath("k2")
 
 [node name="P1 Start" type="Node2D" parent="."]
 

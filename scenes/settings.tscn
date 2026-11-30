@@ -1,0 +1,80 @@
+[gd_scene load_steps=5 format=3 uid="uid://0nxwud61jv2s"]
+
+[ext_resource type="Script" uid="uid://b8ke55r0o3vyo" path="res://scenes/settings_menu.gd" id="1_5p8wc"]
+[ext_resource type="Theme" uid="uid://bkqe1fua4kxi2" path="res://scenes/ui/settings_menu_theme.tres" id="2_6wm04"]
+[ext_resource type="LabelSettings" uid="uid://b64ckmoykstbd" path="res://scenes/ui/settings_menu_text.tres" id="2_r6d6q"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_r6d6q"]
+font_size = 10
+font_color = Color(0, 0, 0, 1)
+outline_size = 2
+
+[node name="Settings" type="VBoxContainer"]
+offset_right = 176.0
+offset_bottom = 174.0
+alignment = 1
+script = ExtResource("1_5p8wc")
+
+[node name="MatchSettingsBtn" type="Label" parent="."]
+layout_mode = 2
+text = "Match Settings:"
+label_settings = SubResource("LabelSettings_r6d6q")
+
+[node name="FirstTo" type="SpinBox" parent="."]
+layout_mode = 2
+theme = ExtResource("2_6wm04")
+theme_override_colors/up_icon_modulate = Color(0.296564, 0.05222631, 0.06126127, 1)
+theme_override_colors/down_icon_modulate = Color(0.296564, 0.05222631, 0.06126127, 1)
+min_value = 1.0
+max_value = 999.0
+value = 5.0
+rounded = true
+prefix = "First to"
+
+[node name="RoundTimeLbl" type="Label" parent="."]
+layout_mode = 2
+text = "Round Time:"
+label_settings = ExtResource("2_r6d6q")
+
+[node name="TimeOptions" type="OptionButton" parent="."]
+layout_mode = 2
+theme = ExtResource("2_6wm04")
+selected = 0
+item_count = 7
+popup/item_0/text = "infinite"
+popup/item_0/id = 0
+popup/item_1/text = "1 minute"
+popup/item_1/id = 1
+popup/item_1/disabled = true
+popup/item_2/text = "30 seconds"
+popup/item_2/id = 2
+popup/item_2/disabled = true
+popup/item_3/text = "20 seconds"
+popup/item_3/id = 3
+popup/item_3/disabled = true
+popup/item_4/text = "10 seconds"
+popup/item_4/id = 4
+popup/item_4/disabled = true
+popup/item_5/text = "5 seconds"
+popup/item_5/id = 5
+popup/item_5/disabled = true
+popup/item_6/text = "2 seconds"
+popup/item_6/id = 6
+popup/item_6/disabled = true
+
+[node name="HSeparator" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="ControlsBtn" type="Button" parent="."]
+layout_mode = 2
+text = "Controls"
+
+[node name="HSeparator2" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="BackBtn" type="Button" parent="."]
+layout_mode = 2
+text = "Back"
+
+[connection signal="value_changed" from="FirstTo" to="." method="_on_first_to_value_changed"]
+[connection signal="button_up" from="BackBtn" to="." method="_on_back_btn_button_up"]

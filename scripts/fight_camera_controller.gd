@@ -1,7 +1,7 @@
 extends Camera2D
 
-var player_1 : Node2D
-var player_2 : Node2D
+var player_l : Node2D
+var player_r : Node2D
 @export var zoom_ratio : float = 175
 @export var max_zoom : float = 2.2
 @export var min_zoom : float = 0.8
@@ -17,10 +17,10 @@ func _process(delta: float) -> void:
 
 
 func center_on_fighters() -> void:
-	var center = Vector2((player_1.position.x + player_2.position.x) / 2,
+	var center = Vector2((player_l.position.x + player_r.position.x) / 2,
 						position.y)
 	position = center
-	var distance = player_1.position.distance_to(player_2.position)
+	var distance = player_l.position.distance_to(player_r.position)
 	if distance > 0:	# shouldn't happen, but prevents div by 0 error anyway
 		var zoom_factor = clamp(zoom_ratio / distance, min_zoom, max_zoom)
 		zoom = Vector2(zoom_factor, zoom_factor)
