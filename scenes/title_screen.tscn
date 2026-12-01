@@ -1,11 +1,12 @@
-[gd_scene load_steps=9 format=3 uid="uid://dtxprinxevrmt"]
+[gd_scene load_steps=10 format=3 uid="uid://dtxprinxevrmt"]
 
 [ext_resource type="Texture2D" uid="uid://c3osmj1khg17o" path="res://sprites/scenery/outdoor dirt platform.png" id="2_s4lrb"]
 [ext_resource type="Texture2D" uid="uid://l58f7tlku7bn" path="res://sprites/scenery/clouds and sky.png" id="3_cs5ya"]
 [ext_resource type="PackedScene" uid="uid://cdmkqws1leltw" path="res://scenes/ui/title_card_and_menu.tscn" id="4_dc4i4"]
-[ext_resource type="Script" uid="uid://djcwntial0piw" path="res://scenes/ui/menu_container.gd" id="4_e54dn"]
+[ext_resource type="Script" uid="uid://djcwntial0piw" path="res://scenes/ui/main_menu_container.gd" id="4_e54dn"]
 [ext_resource type="AudioStream" uid="uid://cad315myr1lfb" path="res://sounds/files/DST-ReturnOfTowerDefenseTheme.mp3" id="4_mgrm8"]
 [ext_resource type="PackedScene" uid="uid://0nxwud61jv2s" path="res://scenes/settings.tscn" id="6_e54dn"]
+[ext_resource type="PackedScene" uid="uid://b7rk3mc563a04" path="res://scenes/side_select.tscn" id="7_3yumr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8i3qt"]
 size = Vector2(256, 64)
@@ -62,5 +63,10 @@ layout_mode = 2
 visible = false
 layout_mode = 2
 
-[connection signal="settings_clicked" from="MenuContainer/TitleCardAndMenu" to="MenuContainer" method="_on_title_card_and_menu_settings_clicked"]
-[connection signal="back_clicked" from="MenuContainer/SettingsMenu" to="MenuContainer" method="_on_settings_menu_back_clicked"]
+[node name="SideSelect" parent="MenuContainer" instance=ExtResource("7_3yumr")]
+visible = false
+layout_mode = 2
+
+[connection signal="settings_clicked" from="MenuContainer/TitleCardAndMenu" to="MenuContainer" method="show_settings"]
+[connection signal="start_clicked" from="MenuContainer/TitleCardAndMenu" to="MenuContainer" method="show_side_select"]
+[connection signal="back_clicked" from="MenuContainer/SettingsMenu" to="MenuContainer" method="show_main_title"]

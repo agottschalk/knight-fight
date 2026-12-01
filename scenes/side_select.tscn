@@ -1,7 +1,8 @@
-[gd_scene load_steps=6 format=3 uid="uid://b7rk3mc563a04"]
+[gd_scene load_steps=7 format=3 uid="uid://b7rk3mc563a04"]
 
 [ext_resource type="Script" uid="uid://bqn33qn4ggsh7" path="res://scenes/side_select.gd" id="1_cvohe"]
 [ext_resource type="LabelSettings" uid="uid://b64ckmoykstbd" path="res://scenes/ui/settings_menu_text.tres" id="2_8dnmp"]
+[ext_resource type="Script" uid="uid://bp4jn3af2hcv6" path="res://scenes/side_select_box.gd" id="2_ym0ol"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ym0ol"]
 font_color = Color(0, 0, 0, 1)
@@ -17,7 +18,7 @@ outline_size = 2
 
 [node name="VBoxContainer" type="VBoxContainer"]
 offset_right = 288.0
-offset_bottom = 131.0
+offset_bottom = 168.0
 script = ExtResource("1_cvohe")
 
 [node name="Label" type="Label" parent="."]
@@ -27,6 +28,7 @@ label_settings = SubResource("LabelSettings_ym0ol")
 horizontal_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 86)
 layout_mode = 2
 
 [node name="LeftColumn" type="VBoxContainer" parent="HBoxContainer"]
@@ -37,8 +39,13 @@ size_flags_horizontal = 3
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="P1Box" type="VBoxContainer" parent="HBoxContainer/CenterColumn"]
+[node name="P1Box" type="VBoxContainer" parent="HBoxContainer/CenterColumn" node_paths=PackedStringArray("left_col", "center_col", "right_col")]
 layout_mode = 2
+script = ExtResource("2_ym0ol")
+player_num = 1
+left_col = NodePath("../../LeftColumn")
+center_col = NodePath("..")
+right_col = NodePath("../../RightColumn")
 
 [node name="P1Lbl" type="Label" parent="HBoxContainer/CenterColumn/P1Box"]
 layout_mode = 2
@@ -52,8 +59,13 @@ text = "Press start"
 label_settings = ExtResource("2_8dnmp")
 horizontal_alignment = 1
 
-[node name="P2Box" type="VBoxContainer" parent="HBoxContainer/CenterColumn"]
+[node name="P2Box" type="VBoxContainer" parent="HBoxContainer/CenterColumn" node_paths=PackedStringArray("left_col", "center_col", "right_col")]
 layout_mode = 2
+script = ExtResource("2_ym0ol")
+player_num = 2
+left_col = NodePath("../../LeftColumn")
+center_col = NodePath("..")
+right_col = NodePath("../../RightColumn")
 
 [node name="P2Lbl" type="Label" parent="HBoxContainer/CenterColumn/P2Box"]
 layout_mode = 2
@@ -70,3 +82,12 @@ horizontal_alignment = 1
 [node name="RightColumn" type="VBoxContainer" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
+
+[node name="StartMatchBtn" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Start"
+
+[connection signal="ready_selected" from="HBoxContainer/CenterColumn/P1Box" to="." method="_on_p_1_box_ready_selected"]
+[connection signal="ready_selected" from="HBoxContainer/CenterColumn/P2Box" to="." method="_on_p_2_box_ready_selected"]
+[connection signal="button_up" from="StartMatchBtn" to="." method="_on_start_match_btn_button_up"]

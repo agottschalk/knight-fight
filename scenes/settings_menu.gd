@@ -5,6 +5,7 @@ signal back_clicked
 
 
 func _on_back_btn_button_up() -> void:
+	visible = false
 	back_clicked.emit()
 
 

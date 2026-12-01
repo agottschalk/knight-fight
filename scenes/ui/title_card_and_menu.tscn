@@ -1,6 +1,5 @@
-[gd_scene load_steps=5 format=3 uid="uid://cdmkqws1leltw"]
+[gd_scene load_steps=4 format=3 uid="uid://cdmkqws1leltw"]
 
-[ext_resource type="Script" uid="uid://u1d7w1rl3njh" path="res://scripts/start_btn.gd" id="1_4nki6"]
 [ext_resource type="Script" uid="uid://du5pwrixilu5u" path="res://scenes/ui/title_card_and_menu.gd" id="1_8e77r"]
 [ext_resource type="Script" uid="uid://br740f88okm3x" path="res://scripts/quit_btn.gd" id="2_ataln"]
 
@@ -28,7 +27,6 @@ size_flags_horizontal = 4
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Start Game"
-script = ExtResource("1_4nki6")
 
 [node name="Settings" type="Button" parent="Buttons"]
 layout_mode = 2
@@ -39,6 +37,6 @@ layout_mode = 2
 text = "Quit"
 script = ExtResource("2_ataln")
 
-[connection signal="button_up" from="Buttons/Start" to="Buttons/Start" method="_on_button_up"]
+[connection signal="button_up" from="Buttons/Start" to="." method="_on_start_button_up"]
 [connection signal="button_up" from="Buttons/Settings" to="." method="_on_settings_button_up"]
 [connection signal="button_up" from="Buttons/Quit" to="Buttons/Quit" method="_on_button_up"]
