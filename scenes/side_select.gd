@@ -12,7 +12,11 @@ extends VBoxContainer
 
 
 func _physics_process(_delta: float) -> void:
-	start_btn.disabled = not (p1_box.player_ready and p2_box.player_ready)
+	if p1_box.player_ready and p2_box.player_ready:
+		start_btn.disabled = false
+		start_btn.grab_focus()
+	else:
+		start_btn.disabled = true
 
 
 func _on_start_match_btn_button_up() -> void:
